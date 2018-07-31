@@ -57,4 +57,12 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Company activity log - generated from the email conversations but a very high-level summary that management can look at 
 1. TFYB - Tools for your business (more like a tagline but can also pick some generic tools and customize for a specific business need)
 1. News Analzyer - analyzing newspaper articles (can be filtered using topics or industry)
+1. Track a Competitor - Infoassistants
+1. Track a company - Infoassistants
+1. Track a product - infoAssistants
+1. Search intent predictor - predicts searchers intent (based on a custom search like search chennai.com)
+1. Web site search intent predictor - why are visitors searching? What are they likely to do?
+1. Patent Analyzers - Analyze a set of patents in a certain space
+1. InfoUse Predictors - Likelihood of using information given (another predictor)
+
 
