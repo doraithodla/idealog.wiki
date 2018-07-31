@@ -1,4 +1,4 @@
-Utterly random and may not make sense at this point
+Utterly random and may not make sense at this point. Also, these ideas are not in any specific order. I am digging up stuff that I wrote up while reading/listening to articles, books and having conversations. Some of them may be old or even antiquated. I just want to list them here and regurgitate a bit. 
 
 1. Move from low levels of information to higher levels (for example from Tweets to trends) 1.TwitterAnalyzer 1.TweetTrends
 1. Slideshare search 
@@ -6,7 +6,7 @@ Utterly random and may not make sense at this point
 1. Tech Book Club 
 1. Can you make it better (have had the domain name for a while. This may become one of my side projects)
 1. Book Research App
-1. Slide deck for a writing a book (a lot of self-brainstorming can happen with something written that can be moved around)
+1. A Slide deck for (writing) a book (a lot of self-brainstorming can happen with something written that can be moved around)
 1. Construct profile for both people we know and don't
 1. User profile analytics (common usage patterns among all users, clustering users based on attributes)
 1. Spot micro-opportunities (a micro opportunity is a way to find a problem, when solved can result in a service or product revenue)
@@ -33,3 +33,28 @@ Utterly random and may not make sense at this point
 1. ProductTracker - part of 1.infoassistants
 1. Tech Tracker - part of 1.infoassistants
 1. FactBase - a database of facts (has been attempted before like opencyc and others)
+1. TWIL - This week I learned (can be a simple product that can track your learning, inspired by #TIL today I learned) and variations - TIL, TMIL (this month) etc. 
+1. TWIB - This week I Built (inspired by TWIL)
+1. Infusing Intelligence - this is not a product but an initiative to add elements of intelligence to various products. We can start with a few thought experiments on improving things from material objects to processes and practices.
+1. Address Extractor (using ML)
+1. Paul Graham article generator (a nice Markov style simple article generator. Training data - all of existing Paul Graham articles)
+1. Sample Startup Story Generator (get all the startup stories on the net and start generating stories)
+1. A broader class will be story generators espcially for the kids
+1. Mindmap creator - Create a mind map from an article by using NLU 
+1. InfoStrategies - a digital product (what kind of into strategies do people need - information about customers, market, competition, products, tools that give you a competitive edge)
+1. Personal Knowledge Base - a build a knowledge base of stuff you know (from the projects you have done)
+1. Home pollution measurement meter - somewhere I read that inside sometimes is more polluted than outside.
+1. learn2learn - techniques for learning better (#digitalproduct)
+1. No code ML apps - How to develop ML apps without writing any code. Many tools are out there to help. #digitalproduct
+1. ML for automobile maintenance
+1. Lead Scorer
+1. Ask an Expert - a tool to find and connect you with an expert (Quora does this well but most with questions and answers)
+1. A conversation analyzer - analysis of conversations on Twitter and FB
+1. Data Lab - a tool to explore data
+1. Listening Test  - Listening comprehension tool 
+1. Virtual Bill Boards - They are the modern advertisements, right?
+1. Intent Extractor - Maybe part of the conversation analyzer
+1. Company activity log - generated from the email conversations but a very high-level summary that management can look at 
+1. TFYB - Tools for your business (more like a tagline but can also pick some generic tools and customize for a specific business need)
+1. News Analzyer - analyzing newspaper articles (can be filtered using topics or industry)
+
