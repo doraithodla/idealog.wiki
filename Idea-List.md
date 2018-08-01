@@ -74,3 +74,4 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[How to avoid people cheating during automated interviews (especially MCQs)]]
 1. [[A  fun game - Half and half]]
 1. [[Learning bots]]
+1. [[Assistants]]
