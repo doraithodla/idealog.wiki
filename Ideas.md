@@ -89,7 +89,10 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. An [[TestBot]] plugin to Visual Studio (starting with Visual Python)
 1. A Google Form to [[TestBot]] converter (Google form does not have a method of scoring. [[TestBot]] will add that capability). Google form also does not capture time for each question (or have a timeout mechanism). 
 1. Probably, a better approach is to create a Google Form like editor for creating tes. So we need to separate interview creation from interview deployment. 
-
+1. [[A Chat KB Analyzer]]
+1. [[Can we make it better]]
+1. [[Build Learning Hubs]]
+1. [[Workforce training and mentorship programs for Students]]
 
 
 
