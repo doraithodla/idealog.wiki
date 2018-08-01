@@ -10,6 +10,7 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Construct profile for both people we know and don't
 1. User profile analytics (common usage patterns among all users, clustering users based on attributes)
 1. Spot micro-opportunities (a micro opportunity is a way to find a problem, when solved can result in a service or product revenue)
+
 1. 1.100products - an initiative to build 100 useful nano/micro/mini products. Inspired by 1.100daysofcode but different
 1. Target Market Info Finder - Find your target market. A user describes the market in a para or two, and we use that as a basis for the search. 
 1. Morning Pages (Not sure where I got this idea from. Certainly something I read)
@@ -75,3 +76,4 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[A  fun game - Half and half]]
 1. [[Learning bots]]
 1. [[Assistants]]
+1. [[AskX Chatbot- Apr 17, 2017]]
