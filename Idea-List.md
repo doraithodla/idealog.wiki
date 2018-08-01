@@ -64,5 +64,13 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Web site search intent predictor - why are visitors searching? What are they likely to do?
 1. Patent Analyzers - Analyze a set of patents in a certain space
 1. InfoUse Predictors - Likelihood of using information given (another predictor)
+1. Personalized emojis (so when I put LOL it is not some general LOL emoji but me) - Take pictures with various emotions.Turn them into line sketches. Use them as personalized emojis.
+1. Microventures - an idea to invest in small useful ventures
+1. MicroVentures is an effort to start small and build value. We do this by converting ideas to prototypes, validating them early and bootstrapping small products/companies. 
+1. Micro-product workshops - Problem Based Learning. Our emphasis would be to build nano-products, micro-products, and mini-products as part of the effort to learn. Working on specific problems help people apply their learning. 
+1. Microproducts - Build really small yet useful micro-products from a list of ideas, test them in the market and generate micro-revenue streams. Thinking of revenues upfront help us focus on products that are useful and have perceived value. 
+1. Utility and Companion Bots - These are hardware products typically simple robots for simple tasks. For example, we plan to build companion bots for children. 
+1. Smile a bit - A mobile app that finds the best angle for your selfie.A user takes a video. System analyses it frame by frame in real time.‎Gives clear instructions - tilt your head to the right, lift your chin up, smile a bit more etc. Presents a list of the best pictures for you to select and add to your collection
+1. [[How to avoid people cheating during automated interviews (especially MCQs)]]
 
 
