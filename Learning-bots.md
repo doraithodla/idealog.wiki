@@ -1,4 +1,4 @@
-Where should I start?
+# Where should I start?
 
 1. With Alexa skills to teach children
 - story bots
@@ -7,11 +7,11 @@ Where should I start?
 - teach children to tell stories
 - answer questions
 
-#Source of content
+# Source of content
  - free books CCC licensed, Wikibooks
 
 
-Also:
+# Also:
 Cortana and Google skills similar to Alexa skills.
 
 
