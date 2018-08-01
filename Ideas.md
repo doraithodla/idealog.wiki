@@ -79,3 +79,5 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[AskX Chatbot- Apr 17, 2017]]
 1. [[Database Assistant]]
 1. [[Database Analyzer]]
+1. [Automatic Trivia Extraction from Wikipedia | http://bit.ly/2oAgeBQ]
+1. [[MetaBot - A Chatbot to answer questions about Chatbots]]
