@@ -73,5 +73,4 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. Smile a bit - A mobile app that finds the best angle for your selfie.A user takes a video. System analyses it frame by frame in real time.‎Gives clear instructions - tilt your head to the right, lift your chin up, smile a bit more etc. Presents a list of the best pictures for you to select and add to your collection
 1. [[How to avoid people cheating during automated interviews (especially MCQs)]]
 1. [[A  fun game - Half and half]]
-
-
+1. [[Learning bots]]
