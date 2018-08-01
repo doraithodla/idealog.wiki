@@ -77,3 +77,5 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[Learning bots]]
 1. [[Assistants]]
 1. [[AskX Chatbot- Apr 17, 2017]]
+1. [[Database Assistant]]
+1. [[Database Analyzer]]
