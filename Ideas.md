@@ -81,3 +81,15 @@ Utterly random and may not make sense at this point. Also, these ideas are not i
 1. [[Database Analyzer]]
 1. [Automatic Trivia Extraction from Wikipedia | http://bit.ly/2oAgeBQ]
 1. [[MetaBot - A Chatbot to answer questions about Chatbots]]
+1. [[QuizBot - A bot to conduct quizzes]]
+1. An [[TestBot]] plugin to Wordpress (needed for the website)
+1. An [[TestBot]] plugin to netbeans
+1. An [[TestBot]] plugin to Eclipse
+1. An [[TestBot]] plugin to popular Python IDEs (we need to pick some)
+1. An [[TestBot]] plugin to Visual Studio (starting with Visual Python)
+1. A Google Form to [[TestBot]] converter (Google form does not have a method of scoring. [[TestBot]] will add that capability). Google form also does not capture time for each question (or have a timeout mechanism). 
+1. Probably, a better approach is to create a Google Form like editor for creating tes. So we need to separate interview creation from interview deployment. 
+
+
+
+
